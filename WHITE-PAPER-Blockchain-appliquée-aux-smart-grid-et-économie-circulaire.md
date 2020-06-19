@@ -1,8 +1,8 @@
-# Livre Blanc/ White Paper :
-# Blockchain appliquée aux smart grid et économie circulaire
+### Livre Blanc/ White Paper
+### Blockchain appliquée aux smart grid et économie circulaire
 
 15/06/2020
-**Problématique :**
+# **Problématique :**
 
 
 La gestion actuelle des smart grids implique l’intervention de plusieurs intermédiaires et la rédactions de plusieurs contrats par des entités centrales qui ne procèdent pas d’une organisation cohérente de leurs prérogatives. La multiplication des auto-producteurs posent d’énormes problèmes aux réseaux de distributions traditionnels conçus de façon univoque. Plus concrètement on peut citer les problèmes suivants :
@@ -15,7 +15,7 @@ La gestion actuelle des smart grids implique l’intervention de plusieurs inter
 
 Tous ces problèmes freinent le développement des smart grid qui sont gages d’économies d’énergie et de baisse des factures énergétiques des consommateurs. Ainsi, surmonter ces obstacles avec une solution unique nous permet d’espérer le marché gigantesque qui se profile.
 
-**Solution proposé :**
+# **Solution proposé :**
 
 Pourquoi la blockchain dans le domaine des énergies et smart grid ? La blockchain répond aux différentes problématiques citées ci-dessus point par point respectivement :
 
@@ -27,11 +27,11 @@ Pourquoi la blockchain dans le domaine des énergies et smart grid ? La blockch
 
 Ces réseaux qui combinent énergie renouvelable et économie de partage se multiplient et entament une transformation du paysage énergétique, tout en permettant de se réapproprier la production et la consommation d’énergie. La blockchain permet d’accompagner cette transformation en facilitant tous les mécanismes de production et de revente d’énergie, en créant de mini réseaux énergétiques distribués et scalables. Ainsi, l’utilisation des capteurs transmettant les informations à la blockchain et les smart contracts, qui régissent l’utilisation de l’énergie et la rémunération des producteurs, entame une vraie révolution dans ce secteur. On peut imaginer appliquer cela du plus petit smart grid à la plus grande smart city. La circulation des tokens, créés lors du lancement du projet, permettra des échanges de biens et services aussi bien au niveau local qu’au niveau internationale.
 
-**Objectif :**
+# **Objectif :**
 
 Apporter un moyen automatisée de distribution et redistribution, des productions et surplus d’énergie renouvelable dans un réseau (de type smart grid) et entre différents acteurs. Les consommateurs et producteurs posséderont une certaine quantité de token pour faire vivre le système. Permettre d’accélérer l’adoption de sources renouvelables d’énergie est un des points à souligner et que la blockchain entrainera puisque ce système peut s’adapter et peut être un argument pour créer de nouveaux smart grid (ou smart city). 
 
-**Technologie utilisée :**
+# **Technologie utilisée :**
 
 La blockchain Hyperledger Sawtooth est la plus adaptée au regard du use case, de consomm’acteur des énergies renouvelables. Smart Grid Token (SGT) est le token représentant un certaine quantité, d’énergie produite  mesurée en kWc (énergie produite par les appareils de productions (1 SGT = 10kWc)), divisible jusqu’à 0,01 SGT donc 0,01 SGT = 0,1kWc.
 
@@ -44,7 +44,7 @@ La blockchain Hyperledger Sawtooth est la plus adaptée au regard du use case, d
 -Capteurs : Ledger Origin Devkit infalsifiables, possédant une clé privé (de laquelle on tire une clé publique) unique, intégré à la blockchain. Avec la combinaison de la clé public et le numéro de l’appareil produisant l’électricité on authentifie la quantité d’énergie disponible produite par chacun des  systèmes de production et donc l’origine renouvelable.
 
 
-**Gouvernance :**
+# **Gouvernance :**
 
 _Tokenization :_
 Si le projet entraîne une levée de fond et/ou créé un token, il est nécessaire de verrouiller la distribution de token au grand public.
@@ -70,10 +70,14 @@ _RGPD :_
 -Informer des démarches de réalisations de la clé privé au travers d’un hard wallet.
 
 
-**RoadMap :**
+# **RoadMap :**
 
+| Phases     | Centré          | Aligné à droite |
+| :--------------- |:---------------:| -----:|
+| Colonne gauche 1 |   ce texte        |  $100 |
+| Colonne gauche 2 | est             |   $10 |
+| Colonne gauche 3 | centré          |    $1 |
 
-***lffe***
 
 
 
