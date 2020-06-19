@@ -1,7 +1,7 @@
-### Livre Blanc/ White Paper
-### Blockchain appliquée aux smart grid et économie circulaire
-
-15/06/2020
+|15/06/2020|
+|:-------:|
+|A.FANOUNI|
+|contact@envenergreen.com|
 # **Problématique :**
 
 
