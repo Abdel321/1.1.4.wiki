@@ -52,7 +52,6 @@ Pour éviter que le projet soit mis à mal voici quelques précautions à prendr
  1- Les fondateurs se partagent les token et une partie est libérée pour les usager de la plate forme. Ensuite la libération de la quantité possédée par les fondateurs est effectuée au bout d’une période prédéfinie entre eux les fondateurs. Les tokens sont partagés entre tous les utilisateurs du réseaux et une certaine quantité aux investisseurs.
  2- Ils est impératif d’exiger un système multisig afin de maintenir un consensus entre les créateurs du système pour éviter une décision unilatérale et éviter l’enrichissement d’une partie prenante et l’effondrement du système.
 Mise en circulation de 400 000 000 de Tokens SGT. 20 % restera bloquée 40 % sera disponible pour les utilisateurs et 40 % sera disponible.
-1 SGT = 0,
  
 _Modalités d’accès :_
 -Permettre l’accès aux usagers et aux participants au réseau. 
@@ -81,7 +80,7 @@ _RGPD :_
 | Déploiement de la BC Hyperledger Sawtooth | Mai 2021   |    MVP Créer le réseau distribué et déploiement de smart contract |
 |Interfaces | Juillet 2021          | Développement des interfaces  producteurs/ consommateurs |
 | Projet finaliser | Septembre 2021   | Livraison du produit finalisé   |
-| Web/ Appli | Janvier 2021    | Création Dapp et applications mobile et consommateurs |
+| Web/ Appli | Janvier 2021    | Création Dapp et applications mobile pour consommateur et producteurs |
 | Création de réseau BC+ smart grid |Décembre 2022         |  Créer un smart grid en amont en y ajoutant la BC incluant tous paramètres : matériels énergétiques et IoT|
 
 # **Cas d’usage :**
