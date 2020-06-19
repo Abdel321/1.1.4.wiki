@@ -56,3 +56,6 @@ RGPD :
 -Seule une bonne pseudonymisation permet une protection des personnes qui réalisent des transactions.
 -Informer des démarches de réalisations de la clé privé au travers d’un hard wallet.
 
+Fondateur :
+CEO et développeur : Abdelhali FANOUNI
+https://www.linkedin.com/in/abdelhali-fanouni/
