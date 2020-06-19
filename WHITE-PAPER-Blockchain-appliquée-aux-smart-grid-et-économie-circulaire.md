@@ -72,17 +72,18 @@ _RGPD :_
 
 # **RoadMap :**
 
-| Phases     | Centré          | Aligné à droite |
-| :--------------- |:---------------:| -----:|
-| Colonne gauche 1 |   ce texte        |  $100 |
-| Colonne gauche 2 | est             |   $10 |
-| Colonne gauche 3 | centré          |    $1 |
+| Phases     | Livraison estimée | Description |
+| :--------------- |:---------------| :-----|
+| Commercial|  Décembre 2020 (Vacances)       |  Signer avec les organismes les opérateurs et les services publics|
+| Création du réseaux blockchain / smart grid | Fevrier 2021 | Introduire les appareils infalsifiables pour intégrer les infos sur la BC. IoT |
+| Déploiement des appareils PoET | Mars 2021 | Le consensus doit être réalisé sur des machines spécifiques |
+| Déploiement de la BC Hyperledger Sawtooth | Mai 2021   |    MVP Créer le réseau distribué et déploiement de smart contract |
+|Interfaces | Juillet 2021          | Développement des interfaces  producteurs/ consommateurs |
+| Projet finaliser | Septembre 2021   | Livraison du produit finalisé   |
+| Web/ Appli | Janvier 2021    | Création Dapp et applications mobile et consommateurs |
+| Création de réseau BC+ smart grid |Décembre 2022         |  Créer un smart grid en amont en y ajoutant la BC incluant tous paramètres : matériels énergétiques et IoT|
 
-
-
-
-
-Cas d’usage :
+# **Cas d’usage :**
 
 Le producteur Adam produit de l’électricité, consomme ce dont il a besoin et le surplus est vendu à Sonia via un smart contract (Adam et Sonia peuvent être aussi des bâtiments, des entreprises, des commerçants ou des maisons individuelles). Les capteurs indiquent à la blockchain la quantité produite et celle disponible par l’intermédiaire des Ledger. Il faudra veiller à ce que tous les acteurs du réseaux aient un accès équitable à la production.
 L’utilisation du réseau entrainant des économies sur la facture d’énergie, permettra de financer les installation de production, d’améliorer l’efficacité énergétique des bâtiments et de profiter de biens et service payés par les jetons. Les commerçants, entreprises accédant au réseau devront proposer des biens et services en échange de jetons puisqu’ils sont aussi consomm’acteur et donc profitent du système et des économies sur leur facteur énergétique.
