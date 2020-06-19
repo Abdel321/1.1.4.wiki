@@ -55,7 +55,3 @@ RGPD :
 -Il faut donc intégrer un message sur la plateforme informant l’usager de l’immuabilité et l’immutabilité des informations et que chacun est donc responsable des informations transmises sur le réseau. 
 -Seule une bonne pseudonymisation permet une protection des personnes qui réalisent des transactions.
 -Informer des démarches de réalisations de la clé privé au travers d’un hard wallet.
-
-Fondateur :
-CEO et développeur : Abdelhali FANOUNI
-https://www.linkedin.com/in/abdelhali-fanouni/
